@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration form</title>
+    <style>
+        form{
+            
+        
+            box-shadow:  0 0 10px #000000;
+            width: 300px;
+            padding: 20px;
+            margin-left: 400px;
+            
+        }
+        input{
+            width: 100%;
+            padding: 5px;
+        }
+         button{
+            width: 100%;
+            padding: 5px;
+       
+            
+        } button{
+            background-color: rgb(2, 205, 2);
+            border: none;
+            color: white;
+        }
+        .male{
+            position: relative;
+            left: -140px;
+        } 
+     
+        
+    </style>
+</head>
+<body>
+    
+
+   
+   <form action="/login" method="post">
+
+<h3>Registration Form</h3>
+<label for="firstname">First Name</label><br>
+<input type="text" name="firstname"><br><br>
+<label for="lastname">Last Name</label><br>
+<input type="text" name="lastname"><br><br>
+<label for="email">Email</label><br>
+<input type="email" name="email"><br><br>
+<label for="phone">Phone</label><br>
+<input type="tel" name="phone"><br><br>
+Gender <br><br>
+<input type="radio" name="radio" value="male" class="male">
+ male
+<input type="radio" name="radio" value="female" class="male">
+female <br><br>
+
+Location<br>
+<input type="text" name="location"><br>
+Comment<br>
+<textarea name="comment" id="" cols="40" rows="5"></textarea><br><br>
+<button>Register</button>
+   </form> 
+   
+</body>
+</html>
